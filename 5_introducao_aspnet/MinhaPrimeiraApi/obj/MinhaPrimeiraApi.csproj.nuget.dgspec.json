@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\sinic\\OneDrive\\Desktop\\Códigos e Projetos\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaPrimeiraApi\\MinhaPrimeiraApi.csproj": {}
+    "C:\\Users\\Aluno\\Documents\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaPrimeiraApi\\MinhaPrimeiraApi.csproj": {}
   },
   "projects": {
-    "C:\\Users\\sinic\\OneDrive\\Desktop\\Códigos e Projetos\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaPrimeiraApi\\MinhaPrimeiraApi.csproj": {
+    "C:\\Users\\Aluno\\Documents\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaPrimeiraApi\\MinhaPrimeiraApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\sinic\\OneDrive\\Desktop\\Códigos e Projetos\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaPrimeiraApi\\MinhaPrimeiraApi.csproj",
+        "projectUniqueName": "C:\\Users\\Aluno\\Documents\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaPrimeiraApi\\MinhaPrimeiraApi.csproj",
         "projectName": "MinhaPrimeiraApi",
-        "projectPath": "C:\\Users\\sinic\\OneDrive\\Desktop\\Códigos e Projetos\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaPrimeiraApi\\MinhaPrimeiraApi.csproj",
-        "packagesPath": "C:\\Users\\sinic\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\sinic\\OneDrive\\Desktop\\Códigos e Projetos\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaPrimeiraApi\\obj\\",
+        "projectPath": "C:\\Users\\Aluno\\Documents\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaPrimeiraApi\\MinhaPrimeiraApi.csproj",
+        "packagesPath": "C:\\Users\\Aluno\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Aluno\\Documents\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaPrimeiraApi\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\sinic\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\Aluno\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
@@ -71,7 +71,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.419/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.421/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
