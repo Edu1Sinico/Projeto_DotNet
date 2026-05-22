@@ -32,3 +32,71 @@ C:\Users\sinic\OneDrive\Desktop\Códigos e Projetos\Projeto_DotNet_Revisao\5_int
 C:\Users\sinic\OneDrive\Desktop\Códigos e Projetos\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\MinhaPrimeiraApi.pdb
 C:\Users\sinic\OneDrive\Desktop\Códigos e Projetos\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\MinhaPrimeiraApi.genruntimeconfig.cache
 C:\Users\sinic\OneDrive\Desktop\Códigos e Projetos\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\ref\MinhaPrimeiraApi.dll
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\bin\Debug\net8.0\appsettings.json
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\bin\Debug\net8.0\MinhaPrimeiraApi.exe
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\bin\Debug\net8.0\MinhaPrimeiraApi.deps.json
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\bin\Debug\net8.0\MinhaPrimeiraApi.runtimeconfig.json
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\bin\Debug\net8.0\MinhaPrimeiraApi.dll
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\bin\Debug\net8.0\MinhaPrimeiraApi.pdb
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\MinhaPrimeiraApi.csproj.AssemblyReference.cache
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\MinhaPrimeiraApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\MinhaPrimeiraApi.AssemblyInfoInputs.cache
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\MinhaPrimeiraApi.AssemblyInfo.cs
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\MinhaPrimeiraApi.csproj.CoreCompileInputs.cache
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\MinhaPrimeiraApi.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\MinhaPrimeiraApi.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\MinhaPrimeiraApi.sourcelink.json
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\staticwebassets\msbuild.MinhaPrimeiraApi.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\staticwebassets\msbuild.build.MinhaPrimeiraApi.props
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.MinhaPrimeiraApi.props
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.MinhaPrimeiraApi.props
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\scopedcss\bundle\MinhaPrimeiraApi.styles.css
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\MinhaPri.D97E80CA.Up2Date
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\MinhaPrimeiraApi.dll
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\refint\MinhaPrimeiraApi.dll
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\MinhaPrimeiraApi.pdb
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\MinhaPrimeiraApi.genruntimeconfig.cache
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\ref\MinhaPrimeiraApi.dll
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\bin\Debug\net8.0\appsettings.json
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\bin\Debug\net8.0\MinhaPrimeiraApi.exe
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\bin\Debug\net8.0\MinhaPrimeiraApi.deps.json
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\bin\Debug\net8.0\MinhaPrimeiraApi.runtimeconfig.json
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\bin\Debug\net8.0\MinhaPrimeiraApi.dll
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\bin\Debug\net8.0\MinhaPrimeiraApi.pdb
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\MinhaPrimeiraApi.csproj.AssemblyReference.cache
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\MinhaPrimeiraApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\MinhaPrimeiraApi.AssemblyInfoInputs.cache
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\MinhaPrimeiraApi.AssemblyInfo.cs
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\MinhaPrimeiraApi.csproj.CoreCompileInputs.cache
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\MinhaPrimeiraApi.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\MinhaPrimeiraApi.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\MinhaPrimeiraApi.sourcelink.json
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\staticwebassets\msbuild.MinhaPrimeiraApi.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\staticwebassets\msbuild.build.MinhaPrimeiraApi.props
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.MinhaPrimeiraApi.props
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.MinhaPrimeiraApi.props
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\scopedcss\bundle\MinhaPrimeiraApi.styles.css
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\MinhaPri.D97E80CA.Up2Date
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\MinhaPrimeiraApi.dll
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\refint\MinhaPrimeiraApi.dll
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\MinhaPrimeiraApi.pdb
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\MinhaPrimeiraApi.genruntimeconfig.cache
+C:\Users\B 789\Downloads\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaPrimeiraApi\obj\Debug\net8.0\ref\MinhaPrimeiraApi.dll
