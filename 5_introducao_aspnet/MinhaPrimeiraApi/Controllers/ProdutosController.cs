@@ -93,6 +93,7 @@ namespace MinhaPrimeiraApi.Controllers
 
             return Ok(produtoDTO);
         }
+        // ------------------------------------------------------------------------------
 
         // Método HTTP Post para realizar o cadastro dos itens na lista. (/api/produtos)
         [HttpPost]
@@ -184,7 +185,7 @@ namespace MinhaPrimeiraApi.Controllers
     }
 }
 
-// Versão antiga
+// Versão antiga Primeiras etapas
 /*
 using System;
 using System.Collections.Generic;

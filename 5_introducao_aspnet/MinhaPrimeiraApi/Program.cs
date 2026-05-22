@@ -10,10 +10,28 @@ Ele configura:
 */
 
 // Criar o construtor da aplicação. É onde começamos a configurar a API.
+using MinhaPrimeiraApi.Services;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Ativa o uso dos Controllers.
 builder.Services.AddControllers();
+
+// Avisando o Program.cs que existe um novo service (ProdutoService).
+builder.Services.AddScoped<ProdutoService>(); // Isso registra o ProdutoService no container de Dependency Injection.
+
+/* 
+    Nesse caso, estamos usando Scoped.
+
+        Scoped = uma instância por requisição HTTP
+
+    Ou seja:
+
+        Uma requisição chega → ASP.NET cria/fornece ProdutoService
+        A requisição termina → escopo acaba
+
+    Para services e repositories em Web APIs, Scoped é muito comum.
+*/
 
 // Ativa o suporte ao Swagger, que é a tela usada para testar a API.
 builder.Services.AddEndpointsApiExplorer();
