@@ -482,19 +482,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\Aluno\\.nuget\\packages\\": {}
+    "C:\\Users\\B 789\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Aluno\\Documents\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaPrimeiraApi\\MinhaPrimeiraApi.csproj",
+      "projectUniqueName": "C:\\Users\\B 789\\Downloads\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaPrimeiraApi\\MinhaPrimeiraApi.csproj",
       "projectName": "MinhaPrimeiraApi",
-      "projectPath": "C:\\Users\\Aluno\\Documents\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaPrimeiraApi\\MinhaPrimeiraApi.csproj",
-      "packagesPath": "C:\\Users\\Aluno\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Aluno\\Documents\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaPrimeiraApi\\obj\\",
+      "projectPath": "C:\\Users\\B 789\\Downloads\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaPrimeiraApi\\MinhaPrimeiraApi.csproj",
+      "packagesPath": "C:\\Users\\B 789\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\B 789\\Downloads\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaPrimeiraApi\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\Aluno\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\B 789\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net8.0"
@@ -551,7 +551,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.421/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.419/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

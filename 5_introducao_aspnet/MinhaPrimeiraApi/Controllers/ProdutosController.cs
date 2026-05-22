@@ -28,6 +28,8 @@ namespace MinhaPrimeiraApi.Controllers
         [HttpGet]
         public IActionResult GetAll()
         {
+
+            // Retorna vários elementos da lista (select)
             var produtosDTO = produtos.Select(p => new ProdutoDTO
             {
                 Id = p.Id,
@@ -43,11 +45,12 @@ namespace MinhaPrimeiraApi.Controllers
         [HttpGet("{id}")]
         public IActionResult GetById(int id)
         {
-            var produto = produtos.FirstOrDefault(p => p.Id == id);
+            var produto = produtos.FirstOrDefault(p => p.Id == id); // Buscando o item pelo ID
 
             if (produto == null)
                 return NotFound("Produto não encontrado.");
 
+            // Retorna apaenas um elemento (pois estamos buscando ele pelo ID)
             var ProdutoDTO = new ProdutoDTO
             {
                 Id = produto.Id,
@@ -59,8 +62,8 @@ namespace MinhaPrimeiraApi.Controllers
             return Ok(ProdutoDTO);
         }
 
-        [HttpGet("buscar")] // Aqui usamos [FromQuery], ou seja, o valor vem da query string: (/api/produtos/buscar?nome=mouse)
-        public IActionResult GetByName(string nome)
+        [HttpGet("buscar")]
+        public IActionResult GetByName([FromQuery] string nome) // Aqui usamos [FromQuery], ou seja, o valor vem da query string: (/api/produtos/buscar?nome=mouse)
         {
             // Ele verifica se a lista contem algum nome que o usuário havia informado
             var produto = produtos
@@ -76,6 +79,21 @@ namespace MinhaPrimeiraApi.Controllers
             return Ok(produto);
         }
 
+        // ------------------------------------------------------------------------------
+        // Desafio: Que retorna a lista de produtos sem o campo Estoque.
+        [HttpGet("resumo")]
+        public IActionResult Summary()
+        {
+            var produtoDTO = produtos.Select(p => new ProdutoResumoDTO
+            {
+                Id = p.Id,
+                Nome = p.Nome,
+                Preco = p.Preco
+            });
+
+            return Ok(produtoDTO);
+        }
+
         // Método HTTP Post para realizar o cadastro dos itens na lista. (/api/produtos)
         [HttpPost]
         public IActionResult Create(CreateProdutoDTO dto) // Agora, recebe o CreateProdutoDTO dto
@@ -83,10 +101,10 @@ namespace MinhaPrimeiraApi.Controllers
             // Antes, o cliente poderia enviar o ID. Agora, o cliente não envia mais o ID.
             var produto = new Produto
             {
-                Id = produtos.Any() ? produtos.Max(p => p.Id) + 1 : 1,
-                Nome = dto.Nome,
-                Preco = dto.Preco,
-                Estoque = dto.Estoque
+                Id = produtos.Any() ? produtos.Max(p => p.Id) + 1 : 1, // Atribui automaticamente o ID (se não tiver nenhum, ele coloca 1, caso contrário, ele soma +1 a partir do último id encontrado).
+                Nome = dto.Nome, // Atribui para a entidade produto via os dados recebido pela DTO validada do cliente.
+                Preco = dto.Preco, // Atribui para a entidade produto via os dados recebido pela DTO validada do cliente.
+                Estoque = dto.Estoque // Atribui para a entidade produto via os dados recebido pela DTO validada do cliente.
             }; // Esse processo é chamado de mapeamento.
 
             /*
@@ -111,6 +129,7 @@ namespace MinhaPrimeiraApi.Controllers
 
             produtos.Add(produto);
 
+            // Adiciona os dados no nosso "espelho" para futuras requisições (sem expor dados sensíveis)
             var produtoDTO = new ProdutoDTO
             {
                 Id = produto.Id,
@@ -124,7 +143,7 @@ namespace MinhaPrimeiraApi.Controllers
 
         // Método HTTP Put para realizar a atualização de um item específico da lista utilizando o ID. (/api/produtos/1)
         [HttpPut("{id}")]
-        public IActionResult Update(int id, Produto produtoAtualizado)
+        public IActionResult Update(int id, UpdateProdutoDTO dto)
         {
 
             var produto = produtos.FirstOrDefault(p => p.Id == id);
@@ -132,10 +151,12 @@ namespace MinhaPrimeiraApi.Controllers
             if (produto == null)
                 return NotFound("Produto não encontrado.");
 
-            produto.Nome = produtoAtualizado.Nome;
-            produto.Preco = produtoAtualizado.Preco;
-            produto.Estoque = produtoAtualizado.Estoque;
+            // Atribui os novos dados validados pela DTO do cliente para a entidade original
+            produto.Nome = dto.Nome;
+            produto.Preco = dto.Preco;
+            produto.Estoque = dto.Estoque;
 
+            // Atualiza os dados para a nossa DTO de espelho
             var produtoDTO = new ProdutoDTO
             {
                 Id = produto.Id,
