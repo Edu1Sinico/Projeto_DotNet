@@ -45,6 +45,18 @@ namespace MinhaPrimeiraApi.Services
                 .ToList();
         }
 
+        // -----------------------------------------------------------------
+        // Desafio: Listar o estoque abaixo de 10
+        public List<ProdutoDTO> ObterProdutosComEstoqueBaixo()
+        {
+            return produtos
+                .Where(p => p.Estoque < 10)
+                .Select(p => MapearParaDTO(p))
+                .ToList();
+        }
+        // -----------------------------------------------------------------
+
+
         // Método para criar produtos
         // Recebe um DTO de entrada, cria uma entidade Produto, adiciona na lista e retorna um DTO de saída.
         public ProdutoDTO Criar(CreateProdutoDTO dto)
@@ -112,3 +124,15 @@ namespace MinhaPrimeiraApi.Services
         }
     }
 }
+
+/*
+    Resumo da etapa
+
+        1. Service separa a lógica do Controller.
+        2. Controller deve ser mais simples.
+        3. Service contém operações da aplicação.
+        4. Dependency Injection permite injetar o Service no Controller.
+        5. AddScoped registra o Service no container de DI.
+        6. O Controller não cria ProdutoService com new.
+        7. A aplicação começa a ficar mais parecida com uma arquitetura em camadas.
+*/

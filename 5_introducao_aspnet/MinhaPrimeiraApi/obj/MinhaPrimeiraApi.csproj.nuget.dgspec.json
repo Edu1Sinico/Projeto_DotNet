@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\sinic\\OneDrive\\Desktop\\Códigos e Projetos\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaPrimeiraApi\\MinhaPrimeiraApi.csproj": {}
+    "C:\\Users\\B 789\\Downloads\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaPrimeiraApi\\MinhaPrimeiraApi.csproj": {}
   },
   "projects": {
-    "C:\\Users\\sinic\\OneDrive\\Desktop\\Códigos e Projetos\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaPrimeiraApi\\MinhaPrimeiraApi.csproj": {
+    "C:\\Users\\B 789\\Downloads\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaPrimeiraApi\\MinhaPrimeiraApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\sinic\\OneDrive\\Desktop\\Códigos e Projetos\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaPrimeiraApi\\MinhaPrimeiraApi.csproj",
+        "projectUniqueName": "C:\\Users\\B 789\\Downloads\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaPrimeiraApi\\MinhaPrimeiraApi.csproj",
         "projectName": "MinhaPrimeiraApi",
-        "projectPath": "C:\\Users\\sinic\\OneDrive\\Desktop\\Códigos e Projetos\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaPrimeiraApi\\MinhaPrimeiraApi.csproj",
-        "packagesPath": "C:\\Users\\sinic\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\sinic\\OneDrive\\Desktop\\Códigos e Projetos\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaPrimeiraApi\\obj\\",
+        "projectPath": "C:\\Users\\B 789\\Downloads\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaPrimeiraApi\\MinhaPrimeiraApi.csproj",
+        "packagesPath": "C:\\Users\\B 789\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\B 789\\Downloads\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaPrimeiraApi\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\sinic\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\B 789\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
