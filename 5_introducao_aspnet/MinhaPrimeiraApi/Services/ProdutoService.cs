@@ -62,7 +62,6 @@ namespace MinhaPrimeiraApi.Services
             // Antes, o cliente poderia enviar o ID. Agora, o cliente não envia mais o ID.
             var produto = new Produto
             {
-                Id = _produtoRepository.GerarProximoId(),
                 Nome = dto.Nome, // Atribui para a entidade produto via os dados recebido pela DTO validada do cliente.
                 Preco = dto.Preco, // Atribui para a entidade produto via os dados recebido pela DTO validada do cliente.
                 Estoque = dto.Estoque // Atribui para a entidade produto via os dados recebido pela DTO validada do cliente.

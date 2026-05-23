@@ -9,6 +9,10 @@ Ele configura:
 
 */
 
+// Pacotes para criação do banco de dados
+using Microsoft.EntityFrameworkCore;
+using MinhaPrimeiraApi.Data;
+
 // Criar o construtor da aplicação. É onde começamos a configurar a API.
 using MinhaPrimeiraApi.Repositories;
 using MinhaPrimeiraApi.Services;
@@ -19,14 +23,26 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers();
 
 // Avisando o Program.cs que existe um novo service (ProdutoService).
-builder.Services.AddScoped<IProdutoService>(); // Isso registra o IProdutoService no container de Dependency Injection.
-builder.Services.AddScoped<IProdutoRepository>(); // Isso registra o IProdutoRepository no container de Dependency Injection.
+builder.Services.AddScoped<IProdutoService, ProdutoService>(); // Isso registra o IProdutoService no container de Dependency Injection.
+builder.Services.AddScoped<IProdutoRepository, ProdutoRepository>(); // Isso registra o IProdutoRepository no container de Dependency Injection.
 
 /*
     Aqui estamos dizendo ao ASP.NET Core:
 
         Quando alguém pedir IProdutoService, entregue ProdutoService.
         Quando alguém pedir IProdutoRepository, entregue ProdutoRepository.
+*/
+
+
+// Registrando o AppDbContext:
+builder.Services.AddDbContext<AppDbContext>(options =>
+    options.UseSqlite(builder.Configuration.GetConnectionString("DefaultConnection")));
+
+/*
+    Estamos dizendo ao ASP.NET Core:
+        → Registre o AppDbContext no container de Dependency Injection.
+        → Quando alguém precisar de AppDbContext, use SQLite.
+        → A connection string está no appsettings.json.
 */
 
 

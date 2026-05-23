@@ -1,0 +1,161 @@
+Guia para criação e configuração do banco de dados — .NET 8 + EF Core 8 + SQLite
+
+
+
+1. Conferir versão do .NET
+
+	dotnet --version
+
+Para projeto em .NET 8, o ideal é aparecer:
+
+	8.0.xxx
+
+=====================================================================================================
+
+2. Instalar pacotes do Entity Framework Core 8
+
+Dentro da pasta do projeto:
+
+	dotnet add package Microsoft.EntityFrameworkCore.Sqlite --version 8.0.0
+	dotnet add package Microsoft.EntityFrameworkCore.Design --version 8.0.0
+
+O pacote SQLite é o provider usado pelo EF Core para trabalhar com banco SQLite.
+
+=====================================================================================================
+
+3. Instalar ferramenta de migrations
+
+	dotnet tool install --global dotnet-ef --version 8.0.0
+
+Verificar:
+
+	dotnet tool install --global dotnet-ef --version 8.0.0
+
+O dotnet ef é usado para criar migrations e atualizar o banco.
+
+=====================================================================================================
+
+4. Criar o DbContext
+
+Criar pasta:
+
+	Data
+
+Arquivo:
+
+	Data/AppDbContext.cs
+
+Código:
+
+	using Microsoft.EntityFrameworkCore;
+	using MinhaPrimeiraApi.Models;
+
+	namespace MinhaPrimeiraApi.Data
+	{
+	    public class AppDbContext : DbContext
+	    {
+	        public AppDbContext(DbContextOptions<AppDbContext> options)
+	            : base(options)
+	        {
+        	}
+	
+        	public DbSet<Produto> Produtos { get; set; }
+	    }
+	}
+
+=====================================================================================================
+
+5. Configurar appsettings.json
+
+	{
+	  "ConnectionStrings": {
+	    "DefaultConnection": "Data Source=produtos.db"
+	  },
+	  "Logging": {
+	    "LogLevel": {
+	      "Default": "Information",
+	      "Microsoft.AspNetCore": "Warning"
+	    }
+	  },
+	  "AllowedHosts": "*"
+	}
+
+=====================================================================================================
+
+6. Configurar Program.cs
+	
+	using Microsoft.EntityFrameworkCore;
+	using MinhaPrimeiraApi.Data;
+	using MinhaPrimeiraApi.Repositories;
+	using MinhaPrimeiraApi.Services;
+
+	var builder = WebApplication.CreateBuilder(args);
+
+	builder.Services.AddControllers();
+
+	builder.Services.AddDbContext<AppDbContext>(options =>
+	    options.UseSqlite(builder.Configuration.GetConnectionString("DefaultConnection")));
+
+	builder.Services.AddScoped<IProdutoService, ProdutoService>();
+	builder.Services.AddScoped<IProdutoRepository, ProdutoRepository>();
+
+	builder.Services.AddEndpointsApiExplorer();
+	builder.Services.AddSwaggerGen();
+
+	var app = builder.Build();
+
+	if (app.Environment.IsDevelopment())
+	{
+	    app.UseSwagger();
+	    app.UseSwaggerUI();
+	}
+
+	app.UseHttpsRedirection();
+	app.UseAuthorization();
+	app.MapControllers();
+	app.Run();
+
+=====================================================================================================
+
+7. Criar migration
+
+	dotnet ef migrations add InitialCreate
+
+=====================================================================================================
+
+8. Criar/atualizar banco
+	
+	dotnet ef database update
+
+=====================================================================================================
+
+9. Comandos úteis para erro
+
+Ver pacotes instalados:
+
+	dotnet list package
+
+Restaurar pacotes:
+
+	dotnet restore
+
+Compilar projeto:
+
+	dotnet build
+
+Limpar cache do NuGet:
+
+	dotnet nuget locals all --clear
+
+=====================================================================================================
+
+Observação importante
+
+Para projeto em .NET 8, mantenha tudo em versão 8.x:
+
+	.NET SDK 8.x
+	Microsoft.EntityFrameworkCore.Sqlite 8.x
+	Microsoft.EntityFrameworkCore.Design 8.x
+	dotnet-ef 8.x
+
+Evite misturar EF Core 8 com EF Core 9 ou 10

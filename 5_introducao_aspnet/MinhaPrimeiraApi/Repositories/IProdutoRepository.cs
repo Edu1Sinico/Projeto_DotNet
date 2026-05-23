@@ -14,6 +14,5 @@ namespace MinhaPrimeiraApi.Repositories
         void Adicionar(Produto produto);
         void Atualizar(Produto produtoAtualizado);
         bool Remover(int id);
-        int GerarProximoId();
     }
 }

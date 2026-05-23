@@ -2,37 +2,37 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
+using MinhaPrimeiraApi.Data;
 using MinhaPrimeiraApi.Models;
 
 namespace MinhaPrimeiraApi.Repositories
 {
     public class ProdutoRepository : IProdutoRepository
     {
-        // Armazenando os dados em uma lista temporária simples na memória.
-        // Aqui estamos simulando um banco de dados usando uma lista
-        private static List<Produto> produtos = new List<Produto>
+
+        private readonly AppDbContext _context;
+
+        public ProdutoRepository(AppDbContext context)
         {
-            new Produto { Id = 1, Nome = "Notebook", Preco = 3500, Estoque = 10},
-            new Produto { Id = 2, Nome = "Mouse", Preco = 80, Estoque = 50 },
-            new Produto { Id = 3, Nome = "Teclado", Preco = 150, Estoque = 30}
-        };
+            _context = context;
+        }
 
         // Retorna todos os produtos
         public List<Produto> ObterTodos()
         {
-            return produtos.ToList(); // Usei ToList() para retornar uma cópia da lista, em vez de expor diretamente a lista original.
+            return _context.Produtos.ToList(); // Usei ToList() para retornar uma cópia da lista, em vez de expor diretamente a lista original.
         }
 
         // Busca um produto pelo Id
         public Produto? ObterPorId(int id)
         {
-            return produtos.FirstOrDefault(p => p.Id == id);
+            return _context.Produtos.FirstOrDefault(p => p.Id == id);
         }
 
         // Busca produtos cujo nome contenha o texto informado
         public List<Produto> BuscarPorNome(string nome)
         {
-            return produtos
+            return _context.Produtos
                 .Where(p => p.Nome.Contains(nome, StringComparison.OrdinalIgnoreCase))
                 .ToList();
         }
@@ -40,20 +40,15 @@ namespace MinhaPrimeiraApi.Repositories
         // Adiciona um produto na lista
         public void Adicionar(Produto produto)
         {
-            produtos.Add(produto);
+            _context.Produtos.Add(produto);
+            _context.SaveChanges();
         }
 
         // Atualiza os dados de um produto já existente
         public void Atualizar(Produto produtoAtualizado)
         {
-            var produto = ObterPorId(produtoAtualizado.Id);
-
-            if (produto == null)
-                return;
-
-            produto.Nome = produtoAtualizado.Nome;
-            produto.Preco = produtoAtualizado.Preco;
-            produto.Estoque = produtoAtualizado.Estoque;
+            _context.Produtos.Update(produtoAtualizado);
+            _context.SaveChanges();
         }
 
         // Remove o produto e retorna: true -> removeu | false -> não encontrou
@@ -64,15 +59,33 @@ namespace MinhaPrimeiraApi.Repositories
             if (produto == null)
                 return false;
 
-            produtos.Remove(produto);
+            _context.Produtos.Remove(produto);
+            _context.SaveChanges();
+
             return true;
         }
 
-        // Gera o próximo ID com base no maior ID já existente.        
-        public int GerarProximoId()
-        {
-            return produtos.Any() ? produtos.Max(p => p.Id) + 1 : 1;
-        }
+        /* 
+            Atenção ao método GerarProximoId!
+
+            Agora temos uma mudança importante.
+
+            Antes, como usávamos lista em memória, nós mesmos gerávamos o Id:
+
+                produto.Id = _produtoRepository.GerarProximoId();
+            
+            Com banco de dados, o ideal é o próprio banco gerar o Id.
+
+            Então o método GerarProximoId() não será mais necessário.
+
+            Mas como ele ainda existe na interface, deixei temporariamente assim:
+
+                public int GerarProximoId()
+                {
+                    return 0;
+                }
+
+        */
     }
 }
 
