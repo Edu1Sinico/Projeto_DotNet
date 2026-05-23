@@ -17,6 +17,9 @@ using MinhaPrimeiraApi.Data;
 using MinhaPrimeiraApi.Repositories;
 using MinhaPrimeiraApi.Services;
 
+// Utilizando os Middleswares que nós criamos
+using MinhaPrimeiraApi.Middlewares;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Ativa o uso dos Controllers.
@@ -66,6 +69,15 @@ builder.Services.AddSwaggerGen();
 // Constrói a aplicação com base nas configurações feitas.
 var app = builder.Build();
 
+// Middlewares (ordem de pipeline):
+
+// Registrando nossas middlewares criadas
+
+app.UseMiddleware<ErrorHandlingMiddleware>();
+// ErrorHandlingMiddleware vem primeiro
+// porque ele consegue capturar erros dos próximos middlewares e controllers.
+
+app.UseMiddleware<RequestLoggingMiddleware>();
 
 if (app.Environment.IsDevelopment())
 {
@@ -73,6 +85,26 @@ if (app.Environment.IsDevelopment())
     app.UseSwagger();
     app.UseSwaggerUI();
 }
+
+/*
+// Criando nossa middleware que mostra no console cada requisição recebida.
+// Aqui estamos criando um middleware inline, ou seja, diretamente no Program.cs
+app.Use(async (context,next) =>
+{
+    Console.WriteLine($"Requisição recebida: {context.Request.Method} {context.Request.Path}");
+    // {context.Request.Method} Pega o método HTTP da requisição (GET,POST,PUT,DELETE)
+    // {context.Request.Path} Pega o caminho acessado: /api/produtos; /api/produtos/1; /swagger
+
+    await next();
+    // Essa é uma das partes mais importantes.
+    // O next() manda a requisição para o próximo middleware do pipeline
+    // Sem await next(), a requisição pararia ali e nunca chegaria no Controller
+
+    Console.WriteLine($"Respota enviada: {context.Response.StatusCode}");
+    // {context.Response.StatusCode} Pega o status code da resposta: 200, 201, 204, 404, 500, ...
+});
+
+*/
 
 // Redireciona requisições HTTP para HTTPS
 app.UseHttpsRedirection();
@@ -85,3 +117,39 @@ app.MapControllers();
 
 // Inicia a aplicação.
 app.Run();
+
+
+/*
+    Resumo da etapa de Middlewares:
+
+        1. Middleware é um componente do pipeline HTTP.
+        2. A requisição passa por middlewares antes de chegar ao Controller.
+        3. A resposta volta pelo pipeline.
+        4. A ordem dos middlewares importa.
+        5. await next() permite seguir para o próximo middleware.
+        6. Sem next(), o middleware pode interromper a requisição.
+        7. UseAuthentication vem antes de UseAuthorization.
+        8. Middleware pode ser inline no Program.cs ou uma classe separada.
+        9. Tratamento global de erros evita repetir try/catch em todos os Controllers.
+        10. ErrorHandlingMiddleware captura exceções e retorna 500 padronizado.
+
+    Fluxo atual do sistema:
+
+        Cliente
+           ↓
+        ErrorHandlingMiddleware
+           ↓
+        RequestLoggingMiddleware
+           ↓
+        UseSwagger / UseHttpsRedirection / UseAuthorization
+           ↓
+        MapControllers
+           ↓
+        ProdutosController
+           ↓
+        Service
+           ↓
+        Repository
+           ↓
+        Banco SQLite
+*/

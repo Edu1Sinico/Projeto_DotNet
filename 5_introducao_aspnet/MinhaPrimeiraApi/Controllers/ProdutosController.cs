@@ -37,7 +37,7 @@ namespace MinhaPrimeiraApi.Controllers
         }
 
         // Requisição HTTP Get para buscar um item específico via ID (/api/produtos/1)
-        [HttpGet("{id}")]
+        [HttpGet("{id:int}")]
         public IActionResult GetById(int id)
         {
             var produto = _produtoService.ObterPorId(id);
@@ -78,7 +78,7 @@ namespace MinhaPrimeiraApi.Controllers
         }
 
         // Método HTTP Put para realizar a atualização de um item específico da lista utilizando o ID. (/api/produtos/1)
-        [HttpPut("{id}")]
+        [HttpPut("{id:int}")] // O {id:int} indica que essa rota só vai aceitar o ID como inteiro.
         public IActionResult Update(int id, UpdateProdutoDTO dto)
         {
             var produto = _produtoService.Atualizar(id, dto);
@@ -90,7 +90,7 @@ namespace MinhaPrimeiraApi.Controllers
         }
 
         // Método HTTP Delete para remover o item específico da lista através do ID. (/api/produtos/1)
-        [HttpDelete("{id}")]
+        [HttpDelete("{id:int}")]
         public IActionResult Delete(int id)
         {
             var removido = _produtoService.Remover(id);

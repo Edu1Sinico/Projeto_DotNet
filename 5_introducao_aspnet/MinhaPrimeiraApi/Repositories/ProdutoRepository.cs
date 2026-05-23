@@ -33,7 +33,7 @@ namespace MinhaPrimeiraApi.Repositories
         public List<Produto> BuscarPorNome(string nome)
         {
             return _context.Produtos
-                .Where(p => p.Nome.Contains(nome, StringComparison.OrdinalIgnoreCase))
+                .Where(p => p.Nome.Contains(nome))
                 .ToList();
         }
 
