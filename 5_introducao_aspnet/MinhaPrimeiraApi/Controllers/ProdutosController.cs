@@ -17,9 +17,9 @@ namespace MinhaPrimeiraApi.Controllers
     public class ProdutosController : Controller
     {
         // Aqui acontece a Depedency Injection:
-        private readonly ProdutoService _produtoService;
+        private readonly IProdutoService _produtoService; // O Controller agora não depende mais diretamente da classe ProdutoService.
 
-        public ProdutosController(ProdutoService produtoService)
+        public ProdutosController(IProdutoService produtoService)
         {
             _produtoService = produtoService;
         }

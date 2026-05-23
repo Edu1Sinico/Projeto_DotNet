@@ -19,8 +19,15 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers();
 
 // Avisando o Program.cs que existe um novo service (ProdutoService).
-builder.Services.AddScoped<ProdutoService>(); // Isso registra o ProdutoService no container de Dependency Injection.
-builder.Services.AddScoped<ProdutoRepository>(); // Isso registra o ProdutoRepository no container de Dependency Injection.
+builder.Services.AddScoped<IProdutoService>(); // Isso registra o IProdutoService no container de Dependency Injection.
+builder.Services.AddScoped<IProdutoRepository>(); // Isso registra o IProdutoRepository no container de Dependency Injection.
+
+/*
+    Aqui estamos dizendo ao ASP.NET Core:
+
+        Quando alguém pedir IProdutoService, entregue ProdutoService.
+        Quando alguém pedir IProdutoRepository, entregue ProdutoRepository.
+*/
 
 
 /* 

@@ -6,7 +6,7 @@ using MinhaPrimeiraApi.Models;
 
 namespace MinhaPrimeiraApi.Repositories
 {
-    public class ProdutoRepository
+    public class ProdutoRepository : IProdutoRepository
     {
         // Armazenando os dados em uma lista temporária simples na memória.
         // Aqui estamos simulando um banco de dados usando uma lista
