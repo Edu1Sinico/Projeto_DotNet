@@ -4,32 +4,33 @@ using System.Linq;
 using System.Threading.Tasks;
 using MinhaPrimeiraApi.DTOs;
 using MinhaPrimeiraApi.Models;
+using MinhaPrimeiraApi.Repositories;
 
 namespace MinhaPrimeiraApi.Services
 {
     public class ProdutoService
     {
-        // Armazenando os dados em uma lista temporária simples na memória.
-        // Aqui estamos simulando um banco de dados usando uma lista
-        // Agora a lista saiu do Controller e foi para o Service:
-        private static List<Produto> produtos = new List<Produto>
+
+        private readonly ProdutoRepository _produtoRepository;
+
+        public ProdutoService(ProdutoRepository produtoRepository)
         {
-            new Produto { Id = 1, Nome = "Notebook", Preco = 3500, Estoque = 10},
-            new Produto { Id = 2, Nome = "Mouse", Preco = 80, Estoque = 50 },
-            new Produto { Id = 3, Nome = "Teclado", Preco = 150, Estoque = 30}
-        }; // Isso significa que o Controller não precisa mais saber onde os produtos estão guardados.
+            _produtoRepository = produtoRepository;
+        }
 
         // Método de obter todos os dados
         public List<ProdutoDTO> ObterTodos()
         {
+            var produtos = _produtoRepository.ObterTodos();
+
             return produtos.Select(p => MapearParaDTO(p)).ToList();
         } // Esse método retorna todos os produtos convertidos para ProdutoDTO.
 
         // Método de obter dados por Id
         public ProdutoDTO? ObterPorId(int id) // O ? indica que esse método pode retornar um ProdutoDTO ou null (Isso é importante porque talvez o produto não exista)
         {
-            var produto = produtos.FirstOrDefault(p => p.Id == id);
-
+            var produto = _produtoRepository.ObterPorId(id);
+            
             if (produto == null)
                 return null;
 
@@ -39,23 +40,20 @@ namespace MinhaPrimeiraApi.Services
 
         public List<ProdutoDTO> BuscarPorNome(string nome)
         {
-            return produtos
-                .Where(p => p.Nome.Contains(nome, StringComparison.OrdinalIgnoreCase))
-                .Select(p => MapearParaDTO(p))
-                .ToList();
+            var produtos = _produtoRepository.BuscarPorNome(nome);
+
+            return produtos.Select(p => MapearParaDTO(p)).ToList();
         }
 
-        // -----------------------------------------------------------------
-        // Desafio: Listar o estoque abaixo de 10
         public List<ProdutoDTO> ObterProdutosComEstoqueBaixo()
         {
-            return produtos
+            var produtos = _produtoRepository.ObterTodos()
                 .Where(p => p.Estoque < 10)
-                .Select(p => MapearParaDTO(p))
                 .ToList();
-        }
-        // -----------------------------------------------------------------
 
+            return produtos.Select(p => MapearParaDTO(p)).ToList();
+
+        }
 
         // Método para criar produtos
         // Recebe um DTO de entrada, cria uma entidade Produto, adiciona na lista e retorna um DTO de saída.
@@ -64,13 +62,13 @@ namespace MinhaPrimeiraApi.Services
             // Antes, o cliente poderia enviar o ID. Agora, o cliente não envia mais o ID.
             var produto = new Produto
             {
-                Id = produtos.Any() ? produtos.Max(p => p.Id) + 1 : 1, // Atribui automaticamente o ID (se não tiver nenhum, ele coloca 1, caso contrário, ele soma +1 a partir do último id encontrado).
+                Id = _produtoRepository.GerarProximoId(),
                 Nome = dto.Nome, // Atribui para a entidade produto via os dados recebido pela DTO validada do cliente.
                 Preco = dto.Preco, // Atribui para a entidade produto via os dados recebido pela DTO validada do cliente.
                 Estoque = dto.Estoque // Atribui para a entidade produto via os dados recebido pela DTO validada do cliente.
             };
 
-            produtos.Add(produto);
+            _produtoRepository.Adicionar(produto);
 
             return MapearParaDTO(produto);
 
@@ -80,8 +78,7 @@ namespace MinhaPrimeiraApi.Services
         // Método de atualizar produtos
         public ProdutoDTO? Atualizar(int id, UpdateProdutoDTO dto)
         {
-            // Procura por ID
-            var produto = produtos.FirstOrDefault(p => p.Id == id);
+            var produto = _produtoRepository.ObterPorId(id);
 
             // Se não exisitr, retorna null.
             if (produto == null)
@@ -92,23 +89,15 @@ namespace MinhaPrimeiraApi.Services
             produto.Preco = dto.Preco;
             produto.Estoque = dto.Estoque;
 
+            _produtoRepository.Atualizar(produto);
+
             return MapearParaDTO(produto);
         }
 
         // Método de remover produtos
         public bool Remover(int id)
         {
-            var produto = produtos.FirstOrDefault(p => p.Id == id);
-
-            // Retorna false se não removeu
-            if (produto == null)
-                return false;
-
-            // Retorna true se removeu
-            produtos.Remove(produto);
-            return true;
-
-            // Isso facilita o Controller decidir se deve responder 204 No Content ou 404 Not Found.
+            return _produtoRepository.Remover(id);
         }
 
         // Método para mapeamento dos dados da entidade para DTO

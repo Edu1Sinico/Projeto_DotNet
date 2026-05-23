@@ -10,6 +10,7 @@ Ele configura:
 */
 
 // Criar o construtor da aplicação. É onde começamos a configurar a API.
+using MinhaPrimeiraApi.Repositories;
 using MinhaPrimeiraApi.Services;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -19,6 +20,8 @@ builder.Services.AddControllers();
 
 // Avisando o Program.cs que existe um novo service (ProdutoService).
 builder.Services.AddScoped<ProdutoService>(); // Isso registra o ProdutoService no container de Dependency Injection.
+builder.Services.AddScoped<ProdutoRepository>(); // Isso registra o ProdutoRepository no container de Dependency Injection.
+
 
 /* 
     Nesse caso, estamos usando Scoped.
@@ -59,4 +62,3 @@ app.MapControllers();
 
 // Inicia a aplicação.
 app.Run();
-
