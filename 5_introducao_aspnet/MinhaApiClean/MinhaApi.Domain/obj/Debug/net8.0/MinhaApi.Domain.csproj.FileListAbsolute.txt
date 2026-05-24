@@ -1,0 +1,12 @@
+C:\Users\sinic\OneDrive\Desktop\Códigos e Projetos\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Domain\bin\Debug\net8.0\MinhaApi.Domain.deps.json
+C:\Users\sinic\OneDrive\Desktop\Códigos e Projetos\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Domain\bin\Debug\net8.0\MinhaApi.Domain.dll
+C:\Users\sinic\OneDrive\Desktop\Códigos e Projetos\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Domain\bin\Debug\net8.0\MinhaApi.Domain.pdb
+C:\Users\sinic\OneDrive\Desktop\Códigos e Projetos\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Domain\obj\Debug\net8.0\MinhaApi.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sinic\OneDrive\Desktop\Códigos e Projetos\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Domain\obj\Debug\net8.0\MinhaApi.Domain.AssemblyInfoInputs.cache
+C:\Users\sinic\OneDrive\Desktop\Códigos e Projetos\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Domain\obj\Debug\net8.0\MinhaApi.Domain.AssemblyInfo.cs
+C:\Users\sinic\OneDrive\Desktop\Códigos e Projetos\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Domain\obj\Debug\net8.0\MinhaApi.Domain.csproj.CoreCompileInputs.cache
+C:\Users\sinic\OneDrive\Desktop\Códigos e Projetos\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Domain\obj\Debug\net8.0\MinhaApi.Domain.sourcelink.json
+C:\Users\sinic\OneDrive\Desktop\Códigos e Projetos\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Domain\obj\Debug\net8.0\MinhaApi.Domain.dll
+C:\Users\sinic\OneDrive\Desktop\Códigos e Projetos\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Domain\obj\Debug\net8.0\refint\MinhaApi.Domain.dll
+C:\Users\sinic\OneDrive\Desktop\Códigos e Projetos\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Domain\obj\Debug\net8.0\MinhaApi.Domain.pdb
+C:\Users\sinic\OneDrive\Desktop\Códigos e Projetos\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Domain\obj\Debug\net8.0\ref\MinhaApi.Domain.dll

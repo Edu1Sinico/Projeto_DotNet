@@ -1,0 +1,298 @@
+CLEAN ARCHITECTURE — PASSO A PASSO
+
+1. Ideia principal
+Clean Architecture serve para organizar o projeto em camadas, separando responsabilidades e evitando que regra de negócio dependa de detalhes externos, como banco de dados, API, Swagger ou Entity Framework.
+
+Regra principal:
+As dependências sempre apontam para dentro.
+
+Ou seja:
+API → Application → Domain
+Infrastructure → Application → Domain
+
+O Domain não depende de ninguém.
+
+--------------------------------------------------
+
+2. Camadas principais
+
+DOMAIN
+Responsável pelo núcleo do sistema.
+Contém:
+- Entidades
+- Enums
+- Exceções de domínio
+- Regras de negócio puras
+
+Exemplo:
+Produto
+DomainException
+
+A camada Domain não deve conhecer banco de dados, API, Controller ou EF Core.
+
+--------------------------------------------------
+
+APPLICATION
+Responsável pelos casos de uso da aplicação.
+Contém:
+- DTOs
+- Interfaces
+- Services
+- Validações de aplicação
+
+Exemplo:
+ProdutoDTO
+CreateProdutoDTO
+UpdateProdutoDTO
+IProdutoService
+IProdutoRepository
+ProdutoService
+
+A camada Application depende do Domain.
+
+--------------------------------------------------
+
+INFRASTRUCTURE
+Responsável pelos detalhes técnicos.
+Contém:
+- DbContext
+- Repositórios concretos
+- Migrations
+- Configurações do Entity Framework
+- Acesso a banco de dados
+- Serviços externos
+
+Exemplo:
+AppDbContext
+ProdutoRepository
+
+A Infrastructure implementa as interfaces definidas na Application.
+
+Instalar os pacotes na raiz:
+
+dotnet add MinhaApi.Infrastructure/MinhaApi.Infrastructure.csproj package Microsoft.EntityFrameworkCore --version 8.0.0
+dotnet add MinhaApi.Infrastructure/MinhaApi.Infrastructure.csproj package Microsoft.EntityFrameworkCore.Sqlite --version 8.0.0
+dotnet add MinhaApi.Infrastructure/MinhaApi.Infrastructure.csproj package Microsoft.EntityFrameworkCore.Design --version 8.0.0
+
+--------------------------------------------------
+
+API
+Responsável pela entrada da aplicação.
+Contém:
+- Controllers
+- Middlewares
+- Program.cs
+- appsettings.json
+- Swagger
+- Configuração de Dependency Injection
+
+Exemplo:
+ProdutosController
+ErrorHandlingMiddleware
+RequestLoggingMiddleware
+
+A API recebe requisições HTTP e chama os Services da Application.
+
+--------------------------------------------------
+
+3. Estrutura recomendada da solução
+
+Criar uma Solution com quatro projetos:
+
+MinhaApi.Domain
+MinhaApi.Application
+MinhaApi.Infrastructure
+MinhaApi.API
+
+Organização geral:
+
+MinhaApi.Domain
+- Entities
+- Enums
+- Exceptions
+
+MinhaApi.Application
+- DTOs
+- Interfaces
+- Services
+
+MinhaApi.Infrastructure
+- Data
+- Repositories
+- Migrations
+
+MinhaApi.API
+- Controllers
+- Middlewares
+- Program.cs
+- appsettings.json
+
+--------------------------------------------------
+
+4. Referências entre os projetos
+
+Application deve referenciar Domain.
+
+Infrastructure deve referenciar:
+- Domain
+- Application
+
+API deve referenciar:
+- Application
+- Infrastructure
+
+O Domain não referencia nenhum outro projeto.
+
+Resumo:
+
+Domain ← Application ← API
+Domain ← Application ← Infrastructure
+
+--------------------------------------------------
+
+5. O que colocar em cada camada
+
+Produto.cs fica em:
+Domain/Entities
+
+DTOs ficam em:
+Application/DTOs
+
+Interfaces ficam em:
+Application/Interfaces
+
+Services ficam em:
+Application/Services
+
+AppDbContext fica em:
+Infrastructure/Data
+
+Repository concreto fica em:
+Infrastructure/Repositories
+
+Controllers ficam em:
+API/Controllers
+
+Middlewares ficam em:
+API/Middlewares
+
+Program.cs e appsettings.json ficam em:
+API
+
+--------------------------------------------------
+
+6. Fluxo de uma requisição
+
+Cliente faz uma requisição HTTP.
+
+A API recebe a requisição no Controller.
+
+O Controller chama uma interface de Service.
+
+O Service executa a lógica da aplicação.
+
+O Service chama uma interface de Repository.
+
+A Infrastructure fornece a implementação real do Repository.
+
+O Repository usa o DbContext.
+
+O DbContext acessa o banco de dados.
+
+A resposta volta para o Controller.
+
+O Controller retorna a resposta HTTP.
+
+Fluxo:
+
+Cliente
+↓
+Controller
+↓
+IProdutoService
+↓
+ProdutoService
+↓
+IProdutoRepository
+↓
+ProdutoRepository
+↓
+AppDbContext
+↓
+Banco de Dados
+
+--------------------------------------------------
+
+7. Configuração no Program.cs
+
+No Program.cs da API, deve-se configurar:
+
+- Controllers
+- Swagger
+- DbContext
+- Services
+- Repositories
+- Middlewares
+- Pipeline HTTP
+
+Também é no Program.cs que ligamos interfaces às implementações.
+
+Exemplo conceitual:
+
+Quando alguém pedir IProdutoService, entregue ProdutoService.
+
+Quando alguém pedir IProdutoRepository, entregue ProdutoRepository.
+
+--------------------------------------------------
+
+8. Configuração do banco
+
+A connection string fica no appsettings.json da API.
+
+O AppDbContext fica na Infrastructure.
+
+As migrations são geradas usando a Infrastructure como projeto onde está o DbContext e a API como projeto inicial.
+
+Comandos seguem esta ideia:
+
+Adicionando o Design e SQL Lite na API:
+
+dotnet add MinhaApi.API/MinhaApi.API.csproj package Microsoft.EntityFrameworkCore.Design --version 8.0.0
+dotnet add MinhaApi.API/MinhaApi.API.csproj package Microsoft.EntityFrameworkCore.Sqlite --version 8.0.0
+
+Criar migration:
+dotnet ef migrations add InitialCreate --project MinhaApi.Infrastructure --startup-project MinhaApi.API
+
+Atualizar banco:
+dotnet ef database update --project MinhaApi.Infrastructure --startup-project MinhaApi.API
+
+--------------------------------------------------
+
+9. Vantagens da Clean Architecture
+
+- Código mais organizado
+- Menor acoplamento
+- Separação clara de responsabilidades
+- Mais fácil testar regras de negócio
+- Mais fácil trocar banco de dados
+- Mais fácil manter e evoluir
+- Domain fica protegido de detalhes técnicos
+- API não acessa banco diretamente
+- Infrastructure concentra tecnologias externas
+
+--------------------------------------------------
+
+10. Resumo final
+
+Clean Architecture separa o sistema em camadas.
+
+Domain guarda o núcleo e as regras principais.
+
+Application organiza os casos de uso, DTOs, interfaces e services.
+
+Infrastructure implementa banco de dados e detalhes técnicos.
+
+API expõe o sistema através de Controllers e configurações.
+
+A regra mais importante é:
+Dependências sempre apontam para dentro.
