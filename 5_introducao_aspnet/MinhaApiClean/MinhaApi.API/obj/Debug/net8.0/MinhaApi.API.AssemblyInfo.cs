@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MinhaApi.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a2a6b584b15428d848cd0eb0cecdcec8653df792")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+94618173538801cd15a5f3664b95446d4959cef7")]
 [assembly: System.Reflection.AssemblyProductAttribute("MinhaApi.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MinhaApi.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

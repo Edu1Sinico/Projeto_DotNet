@@ -55,6 +55,7 @@ namespace MinhaApi.API.Controllers
             return Ok(produtos);
         }
         // -----------------------------------------------------------------
+        
         [HttpGet("buscar")]
         public IActionResult GetByName([FromQuery] string nome) // Aqui usamos [FromQuery], ou seja, o valor vem da query string: (/api/produtos/buscar?nome=mouse)
         {
