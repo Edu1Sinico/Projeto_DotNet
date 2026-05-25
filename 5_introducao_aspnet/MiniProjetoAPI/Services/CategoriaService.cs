@@ -20,7 +20,7 @@ namespace MiniProjetoAPI.Services
 
         public List<CategoriaDTO> ObterTodos()
         {
-            var categorias = _categoriaRepository.obterTodos();
+            var categorias = _categoriaRepository.ObterTodos();
 
             return categorias.Select(p => MapearParaDTO(p)).ToList();
         }

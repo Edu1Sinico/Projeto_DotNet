@@ -11,6 +11,7 @@ namespace MiniProjetoAPI.Repositories
         List<Produto> ObterTodos();
         Produto? ObterPorId(int id);
         List<Produto> BuscarPorNome(string nome);
+        List<Produto> BuscarPorCategoria(int id);
         void Adicionar(Produto produto);
         void Atualizar(Produto produtoAtualizado);
         bool Remover(int id);

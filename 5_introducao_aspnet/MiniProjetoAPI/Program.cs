@@ -1,44 +1,44 @@
+// Pacotes para criação do banco de dados
+using Microsoft.EntityFrameworkCore;
+using MiniProjetoAPI.Data;
+using MiniProjetoAPI.Repositories;
+using MiniProjetoAPI.Services;
+
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
-// Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
+// Ativa o uso dos Controllers.
+builder.Services.AddControllers();
+
+// Avisando o Program.cs que existe um novo service (ProdutoService).
+builder.Services.AddScoped<IProdutoService, ProdutoService>(); // Isso registra o IProdutoService no container de Dependency Injection.
+builder.Services.AddScoped<IProdutoRepository, ProdutoRepository>(); // Isso registra o IProdutoRepository no container de Dependency Injection.
+
+// Registrando o AppDbContext:
+builder.Services.AddDbContext<AppDbContext>(options =>
+    options.UseSqlite(builder.Configuration.GetConnectionString("DefaultConnection")));
+
+// Ativa o suporte ao Swagger, que é a tela usada para testar a API.
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
+// Constrói a aplicação com base nas configurações feitas.
 var app = builder.Build();
 
-// Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
 {
+    // Ativa a documentação visual da API no navegador.
     app.UseSwagger();
     app.UseSwaggerUI();
 }
 
+// Redireciona requisições HTTP para HTTPS
 app.UseHttpsRedirection();
 
-var summaries = new[]
-{
-    "Freezing", "Bracing", "Chilly", "Cool", "Mild", "Warm", "Balmy", "Hot", "Sweltering", "Scorching"
-};
+// Ativa o middleware de autorização
+app.UseAuthorization();
 
-app.MapGet("/weatherforecast", () =>
-{
-    var forecast =  Enumerable.Range(1, 5).Select(index =>
-        new WeatherForecast
-        (
-            DateOnly.FromDateTime(DateTime.Now.AddDays(index)),
-            Random.Shared.Next(-20, 55),
-            summaries[Random.Shared.Next(summaries.Length)]
-        ))
-        .ToArray();
-    return forecast;
-})
-.WithName("GetWeatherForecast")
-.WithOpenApi();
+// Mapeia os Controllers, ou seja, permite que as rotas dos controllers funcionem.
+app.MapControllers();
 
+// Inicia a aplicação.
 app.Run();
-
-record WeatherForecast(DateOnly Date, int TemperatureC, string? Summary)
-{
-    public int TemperatureF => 32 + (int)(TemperatureC / 0.5556);
-}
