@@ -13,7 +13,7 @@ namespace MiniProjetoAPI.Services
 
         private readonly ICategoriaRepository _categoriaRepository;
 
-        public CategoriaService(CategoriaRepository categoriaRepository)
+        public CategoriaService(ICategoriaRepository categoriaRepository)
         {
             _categoriaRepository = categoriaRepository;
         }
@@ -39,7 +39,7 @@ namespace MiniProjetoAPI.Services
         {
             var categoria = new Categoria
             {
-                NomeCategoria = dto.NomeCategoria,
+                Nome = dto.Nome,
             };
 
             _categoriaRepository.Adicionar(categoria);
@@ -54,7 +54,7 @@ namespace MiniProjetoAPI.Services
             if (categoria == null)
                 return null;
 
-            categoria.NomeCategoria = dto.NomeCategoria;
+            categoria.Nome = dto.Nome;
 
             _categoriaRepository.Atualizar(categoria);
 
@@ -71,7 +71,7 @@ namespace MiniProjetoAPI.Services
             return new CategoriaDTO
             {
                 Id = categoria.Id,
-                NomeCategoria = categoria.NomeCategoria
+                Nome = categoria.Nome
             };
         }
     }

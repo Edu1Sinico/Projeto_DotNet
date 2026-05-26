@@ -11,6 +11,6 @@ namespace MiniProjetoAPI.DTOs
         public string Nome { get; set; } = string.Empty;
         public decimal Preco { get; set; }
         public int Estoque { get; set; }
-        public int IdCategoria { get; set; }
+        public int CategoriaId { get; set; }
     }
 }

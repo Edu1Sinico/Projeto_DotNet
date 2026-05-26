@@ -1,10 +1,4 @@
-using System;
-using System.Collections.Generic;
-using System.Diagnostics;
-using System.Linq;
-using System.Threading.Tasks;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.Extensions.Logging;
 using MiniProjetoAPI.DTOs;
 using MiniProjetoAPI.Services;
 
@@ -12,11 +6,11 @@ namespace MiniProjetoAPI.Controllers
 {
     [ApiController]
     [Route("api/[controller]")]
-    public class CategoriaController : Controller
+    public class CategoriasController : ControllerBase
     {
         private readonly ICategoriaService _categoriaService;
 
-        public CategoriaController(CategoriaService categoriaService)
+        public CategoriaController(ICategoriaService categoriaService)
         {
             _categoriaService = categoriaService;
         }
@@ -24,7 +18,7 @@ namespace MiniProjetoAPI.Controllers
         [HttpGet]
         public IActionResult GetAll()
         {
-            var categorias = _categoriaService;
+            var categorias = _categoriaService.ObterTodos();
 
             return Ok(categorias);
         }
@@ -56,7 +50,7 @@ namespace MiniProjetoAPI.Controllers
             if (categoria == null)
                 return NotFound("Categoria não encontrada.");
 
-            return Ok(categoria);
+            return NoContent();
         }
 
         [HttpDelete("{id:int}")]

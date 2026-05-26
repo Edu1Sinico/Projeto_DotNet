@@ -13,7 +13,7 @@ namespace MiniProjetoAPI.Services
 
         private readonly IProdutoRepository _produtoRepository;
 
-        public ProdutoService(ProdutoRepository produtoRepository)
+        public ProdutoService(IProdutoRepository produtoRepository)
         {
             _produtoRepository = produtoRepository;
         }
@@ -65,7 +65,7 @@ namespace MiniProjetoAPI.Services
                 Nome = dto.Nome,
                 Preco = dto.Preco,
                 Estoque = dto.Estoque,
-                IdCategoria = dto.IdCategoria
+                CategoriaId = dto.CategoriaId
             };
 
             _produtoRepository.Adicionar(produto);
@@ -83,7 +83,7 @@ namespace MiniProjetoAPI.Services
             produto.Nome = dto.Nome;
             produto.Preco = dto.Preco;
             produto.Estoque = dto.Estoque;
-            produto.IdCategoria = dto.IdCategoria;
+            produto.CategoriaId = dto.CategoriaId;
 
             _produtoRepository.Atualizar(produto);
 
@@ -104,7 +104,7 @@ namespace MiniProjetoAPI.Services
                 Nome = produto.Nome,
                 Preco = produto.Preco,
                 Estoque = produto.Estoque,
-                IdCategoria = produto.IdCategoria
+                CategoriaId = produto.CategoriaId
             };
         }
     }

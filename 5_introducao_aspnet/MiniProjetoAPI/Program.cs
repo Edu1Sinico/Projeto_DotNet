@@ -12,6 +12,9 @@ builder.Services.AddControllers();
 // Avisando o Program.cs que existe um novo service (ProdutoService).
 builder.Services.AddScoped<IProdutoService, ProdutoService>(); // Isso registra o IProdutoService no container de Dependency Injection.
 builder.Services.AddScoped<IProdutoRepository, ProdutoRepository>(); // Isso registra o IProdutoRepository no container de Dependency Injection.
+builder.Services.AddScoped<ICategoriaService, CategoriaService>();
+builder.Services.AddScoped<ICategoriaRepository, CategoriaRepository>();
+
 
 // Registrando o AppDbContext:
 builder.Services.AddDbContext<AppDbContext>(options =>

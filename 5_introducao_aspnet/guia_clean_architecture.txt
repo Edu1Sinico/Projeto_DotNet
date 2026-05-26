@@ -97,12 +97,30 @@ A API recebe requisições HTTP e chama os Services da Application.
 
 3. Estrutura recomendada da solução
 
+Comando para criar a solução:
+
+dotnet new sln -n (nome da solução)
+
 Criar uma Solution com quatro projetos:
 
 MinhaApi.Domain
 MinhaApi.Application
 MinhaApi.Infrastructure
 MinhaApi.API
+
+Comandos para criar os projetos:
+
+dotnet new classlib -n (nome da solução).Domain
+dotnet new classlib -n (nome da solução).Application
+dotnet new classlib -n (nome da solução).Infrastructure
+dotnet new webapi -n (nome da solução).API
+
+Comandos para aplicar os projetos para solução criada:
+
+dotnet sln add (nome da solução).Domain/(nome da solução).Domain.csproj
+dotnet sln add (nome da solução).Application/(nome da solução).Application.csproj
+dotnet sln add (nome da solução).Infrastructure/(nome da solução).Infrastructure.csproj
+dotnet sln add (nome da solução).API/(nome da solução).API.csproj
 
 Organização geral:
 
@@ -133,13 +151,23 @@ MinhaApi.API
 
 Application deve referenciar Domain.
 
+Comandos para referenciar:
+
+dotnet add (nome da solução).Application/(nome da solução).Application.csproj reference (nome da solução).Domain/(nome da solução).Domain.csproj
+
 Infrastructure deve referenciar:
 - Domain
 - Application
 
+dotnet add (nome da solução).Infrastructure/(nome da solução).Infrastructure.csproj reference (nome da solução).Domain/(nome da solução).Domain.csproj
+dotnet add (nome da solução).Infrastructure/(nome da solução).Infrastructure.csproj reference (nome da solução).Application/(nome da solução).Application.csproj
+
 API deve referenciar:
 - Application
 - Infrastructure
+
+dotnet add (nome da solução).API/(nome da solução).API.csproj reference (nome da solução).Application/(nome da solução).Application.csproj
+dotnet add (nome da solução).API/(nome da solução).API.csproj reference (nome da solução).Infrastructure/(nome da solução).Infrastructure.csproj
 
 O Domain não referencia nenhum outro projeto.
 
@@ -147,6 +175,8 @@ Resumo:
 
 Domain ← Application ← API
 Domain ← Application ← Infrastructure
+
+
 
 --------------------------------------------------
 

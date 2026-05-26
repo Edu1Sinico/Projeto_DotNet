@@ -36,7 +36,7 @@ namespace MiniProjetoAPI.Repositories
         public List<Produto> BuscarPorCategoria(int id)
         {
             return _context.Produtos
-                    .Where(p => p.IdCategoria == id)
+                    .Where(p => p.CategoriaId == id)
                     .ToList();
         }
 

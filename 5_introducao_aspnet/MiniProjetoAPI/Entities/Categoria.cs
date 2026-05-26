@@ -8,6 +8,7 @@ namespace MiniProjetoAPI.Entities
     public class Categoria
     {
         public int Id{get;set;}
-        public string NomeCategoria{get;set;} = string.Empty;
+        public string Nome{get;set;} = string.Empty;
+        public List<Produto> Produtos { get; set; } = new(); // Armazena todos os produtos de acordo com a categoria.
     }
 }

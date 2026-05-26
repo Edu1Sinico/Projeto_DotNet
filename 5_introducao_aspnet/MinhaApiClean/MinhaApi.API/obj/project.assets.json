@@ -3052,19 +3052,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\sinic\\.nuget\\packages\\": {}
+    "C:\\Users\\Aluno\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "c:\\Users\\sinic\\OneDrive\\Desktop\\Códigos e Projetos\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaApiClean\\MinhaApi.API\\MinhaApi.API.csproj",
+      "projectUniqueName": "C:\\Users\\Aluno\\Documents\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaApiClean\\MinhaApi.API\\MinhaApi.API.csproj",
       "projectName": "MinhaApi.API",
-      "projectPath": "c:\\Users\\sinic\\OneDrive\\Desktop\\Códigos e Projetos\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaApiClean\\MinhaApi.API\\MinhaApi.API.csproj",
-      "packagesPath": "C:\\Users\\sinic\\.nuget\\packages\\",
-      "outputPath": "c:\\Users\\sinic\\OneDrive\\Desktop\\Códigos e Projetos\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaApiClean\\MinhaApi.API\\obj\\",
+      "projectPath": "C:\\Users\\Aluno\\Documents\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaApiClean\\MinhaApi.API\\MinhaApi.API.csproj",
+      "packagesPath": "C:\\Users\\Aluno\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Aluno\\Documents\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaApiClean\\MinhaApi.API\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\sinic\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\Aluno\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net8.0"
@@ -3076,11 +3076,11 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\sinic\\OneDrive\\Desktop\\Códigos e Projetos\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaApiClean\\MinhaApi.Application\\MinhaApi.Application.csproj": {
-              "projectPath": "C:\\Users\\sinic\\OneDrive\\Desktop\\Códigos e Projetos\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaApiClean\\MinhaApi.Application\\MinhaApi.Application.csproj"
+            "C:\\Users\\Aluno\\Documents\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaApiClean\\MinhaApi.Application\\MinhaApi.Application.csproj": {
+              "projectPath": "C:\\Users\\Aluno\\Documents\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaApiClean\\MinhaApi.Application\\MinhaApi.Application.csproj"
             },
-            "C:\\Users\\sinic\\OneDrive\\Desktop\\Códigos e Projetos\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaApiClean\\MinhaApi.Infrastructure\\MinhaApi.Infrastructure.csproj": {
-              "projectPath": "C:\\Users\\sinic\\OneDrive\\Desktop\\Códigos e Projetos\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaApiClean\\MinhaApi.Infrastructure\\MinhaApi.Infrastructure.csproj"
+            "C:\\Users\\Aluno\\Documents\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaApiClean\\MinhaApi.Infrastructure\\MinhaApi.Infrastructure.csproj": {
+              "projectPath": "C:\\Users\\Aluno\\Documents\\Projeto_DotNet_Revisao\\5_introducao_aspnet\\MinhaApiClean\\MinhaApi.Infrastructure\\MinhaApi.Infrastructure.csproj"
             }
           }
         }
@@ -3138,7 +3138,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.419/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.421/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

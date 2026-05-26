@@ -18,3 +18,23 @@ C:\Users\sinic\OneDrive\Desktop\Códigos e Projetos\Projeto_DotNet_Revisao\5_int
 C:\Users\sinic\OneDrive\Desktop\Códigos e Projetos\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Infrastructure\obj\Debug\net8.0\MinhaApi.Infrastructure.pdb
 C:\Users\sinic\OneDrive\Desktop\Códigos e Projetos\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Infrastructure\obj\Debug\net8.0\MinhaApi.Infrastructure.genruntimeconfig.cache
 C:\Users\sinic\OneDrive\Desktop\Códigos e Projetos\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Infrastructure\obj\Debug\net8.0\ref\MinhaApi.Infrastructure.dll
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Infrastructure\bin\Debug\net8.0\MinhaApi.Infrastructure.deps.json
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Infrastructure\bin\Debug\net8.0\MinhaApi.Infrastructure.runtimeconfig.json
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Infrastructure\bin\Debug\net8.0\MinhaApi.Infrastructure.dll
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Infrastructure\bin\Debug\net8.0\MinhaApi.Infrastructure.pdb
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Infrastructure\bin\Debug\net8.0\MinhaApi.Application.dll
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Infrastructure\bin\Debug\net8.0\MinhaApi.Domain.dll
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Infrastructure\bin\Debug\net8.0\MinhaApi.Domain.pdb
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Infrastructure\bin\Debug\net8.0\MinhaApi.Application.pdb
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Infrastructure\obj\Debug\net8.0\MinhaApi.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Infrastructure\obj\Debug\net8.0\MinhaApi.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Infrastructure\obj\Debug\net8.0\MinhaApi.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Infrastructure\obj\Debug\net8.0\MinhaApi.Infrastructure.AssemblyInfo.cs
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Infrastructure\obj\Debug\net8.0\MinhaApi.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Infrastructure\obj\Debug\net8.0\MinhaApi.Infrastructure.sourcelink.json
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Infrastructure\obj\Debug\net8.0\MinhaApi.F06C199D.Up2Date
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Infrastructure\obj\Debug\net8.0\MinhaApi.Infrastructure.dll
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Infrastructure\obj\Debug\net8.0\refint\MinhaApi.Infrastructure.dll
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Infrastructure\obj\Debug\net8.0\MinhaApi.Infrastructure.pdb
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Infrastructure\obj\Debug\net8.0\MinhaApi.Infrastructure.genruntimeconfig.cache
+C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Infrastructure\obj\Debug\net8.0\ref\MinhaApi.Infrastructure.dll

@@ -13,10 +13,10 @@ namespace MiniProjetoAPI.Controllers
 {
     [ApiController]
     [Route("api/[controller]")]
-    public class ProdutoController : Controller
+    public class ProdutosController : ControllerBase
     {
         private readonly IProdutoService _produtoService;
-        public ProdutoController(ProdutoService produtoService)
+        public ProdutoController(IProdutoService produtoService)
         {
             _produtoService = produtoService;
         }
@@ -24,7 +24,7 @@ namespace MiniProjetoAPI.Controllers
         [HttpGet]
         public IActionResult GetAll()
         {
-            var produtos = _produtoService;
+            var produtos = _produtoService.ObterTodos();
 
             return Ok(produtos);
         }
@@ -49,9 +49,9 @@ namespace MiniProjetoAPI.Controllers
         }
 
         [HttpGet("categoria/{id:int}")]
-        public IActionResult GetByCategory(int idCategoria)
+        public IActionResult GetByCategory(int categoriaId)
         {
-            var produtos = _produtoService.BuscarPorCategoria(idCategoria);
+            var produtos = _produtoService.BuscarPorCategoria(categoriaId);
 
             return Ok(produtos);
         }

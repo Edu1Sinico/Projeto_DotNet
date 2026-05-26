@@ -10,6 +10,6 @@ namespace MiniProjetoAPI.DTOs
     {
         [Required(ErrorMessage = "O nome da categoria é obrigatório.")]
         [MaxLength(100, ErrorMessage = "O nome da categoria deve ter no máximo 100 caracteres.")]
-        public string NomeCategoria { get; set; } = string.Empty;
+        public string Nome { get; set; } = string.Empty;
     }
 }

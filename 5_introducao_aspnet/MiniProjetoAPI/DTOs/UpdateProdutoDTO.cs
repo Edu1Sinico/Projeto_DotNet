@@ -19,7 +19,7 @@ namespace MiniProjetoAPI.DTOs
         public int Estoque { get; set; }
 
         [Required(ErrorMessage = "A categoria do produto é obrigatória.")]
-        [Range(0, 99999, ErrorMessage = "O ID da categoria não pode ser negativo.")]
-        public int IdCategoria { get; set; }
+        [Range(0, int.MaxValue, ErrorMessage = "O ID da categoria não pode ser negativo.")]
+        public int CategoriaId { get; set; }
     }
 }

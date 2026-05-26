@@ -8,6 +8,7 @@ namespace MiniProjetoAPI.DTOs
     public class CategoriaDTO
     {
         public int Id { get; set; }
-        public string NomeCategoria { get; set; } = string.Empty;
+        public string Nome { get; set; } = string.Empty;
+        public string CategoriaNome { get; set; } = string.Empty;
     }
 }
