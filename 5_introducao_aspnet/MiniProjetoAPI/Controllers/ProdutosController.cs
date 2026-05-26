@@ -1,12 +1,6 @@
-using System;
-using System.Collections.Generic;
-using System.Diagnostics;
-using System.Linq;
-using System.Threading.Tasks;
+
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.Extensions.Logging;
 using MiniProjetoAPI.DTOs;
-using MiniProjetoAPI.Entities;
 using MiniProjetoAPI.Services;
 
 namespace MiniProjetoAPI.Controllers
@@ -16,7 +10,7 @@ namespace MiniProjetoAPI.Controllers
     public class ProdutosController : ControllerBase
     {
         private readonly IProdutoService _produtoService;
-        public ProdutoController(IProdutoService produtoService)
+        public ProdutosController(IProdutoService produtoService)
         {
             _produtoService = produtoService;
         }

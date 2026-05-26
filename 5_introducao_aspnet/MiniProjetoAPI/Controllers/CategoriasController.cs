@@ -10,7 +10,7 @@ namespace MiniProjetoAPI.Controllers
     {
         private readonly ICategoriaService _categoriaService;
 
-        public CategoriaController(ICategoriaService categoriaService)
+        public CategoriasController(ICategoriaService categoriaService)
         {
             _categoriaService = categoriaService;
         }

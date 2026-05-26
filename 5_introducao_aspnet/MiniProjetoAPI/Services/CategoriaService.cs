@@ -1,7 +1,3 @@
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
 using MiniProjetoAPI.DTOs;
 using MiniProjetoAPI.Entities;
 using MiniProjetoAPI.Repositories;
@@ -22,7 +18,7 @@ namespace MiniProjetoAPI.Services
         {
             var categorias = _categoriaRepository.ObterTodos();
 
-            return categorias.Select(p => MapearParaDTO(p)).ToList();
+            return categorias.Select(c => MapearParaDTO(c)).ToList();
         }
 
         public CategoriaDTO? ObterPorId(int id)
@@ -39,7 +35,7 @@ namespace MiniProjetoAPI.Services
         {
             var categoria = new Categoria
             {
-                Nome = dto.Nome,
+                Nome = dto.Nome.Trim()
             };
 
             _categoriaRepository.Adicionar(categoria);
@@ -54,7 +50,7 @@ namespace MiniProjetoAPI.Services
             if (categoria == null)
                 return null;
 
-            categoria.Nome = dto.Nome;
+            categoria.Nome = dto.Nome.Trim();
 
             _categoriaRepository.Atualizar(categoria);
 
@@ -63,6 +59,14 @@ namespace MiniProjetoAPI.Services
 
         public bool Remover(int id)
         {
+            var categoria = _categoriaRepository.ObterPorId(id);
+
+            if (categoria == null)
+                return false;
+
+            if (categoria.Produtos.Any())
+                throw new InvalidOperationException("Não é possível remover uma categoria com produtos vinculados.");
+
             return _categoriaRepository.Remover(id);
         }
 

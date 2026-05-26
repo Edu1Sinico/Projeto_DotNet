@@ -8,6 +8,6 @@ build_property.PlatformNeutralAssembly =
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = MinhaApi.Infrastructure
-build_property.ProjectDir = C:\Users\Aluno\Documents\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Infrastructure\
+build_property.ProjectDir = C:\Users\sinic\OneDrive\Desktop\Códigos e Projetos\Projeto_DotNet_Revisao\5_introducao_aspnet\MinhaApiClean\MinhaApi.Infrastructure\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
